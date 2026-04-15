@@ -1,5 +1,5 @@
-#ifndef DATA_H
-#define DATA_H
+#ifndef TYPES_H
+#define TYPES_H
 
 struct s_data {
   int a;
